@@ -1,0 +1,55 @@
+[gd_resource type="Theme" load_steps=6 format=3 uid="uid://cm3e4k1bjnk6p"]
+
+[ext_resource type="FontFile" uid="uid://cy6xjum10vwjp" path="res://eren's/ui/theme/GravityRegular5.ttf" id="1_t6c4b"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bipdn"]
+content_margin_left = 10.0
+content_margin_top = 5.0
+content_margin_right = 10.0
+content_margin_bottom = 5.0
+bg_color = Color(0.022722524, 0.017377945, 0.04581116, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.38431373, 0.42352942, 0.5294118, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cni3f"]
+content_margin_left = 10.0
+content_margin_top = 5.0
+content_margin_right = 10.0
+content_margin_bottom = 5.0
+bg_color = Color(0.32277036, 0.28534496, 0.446644, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.38431373, 0.42352942, 0.5294118, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q67kw"]
+content_margin_left = 10.0
+content_margin_top = 5.0
+content_margin_right = 10.0
+content_margin_bottom = 5.0
+bg_color = Color(0.16364637, 0.14084622, 0.23794669, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.38431373, 0.42352942, 0.5294118, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_41ywq"]
+bg_color = Color(0.4083453, 0.011677462, 0.08455044, 1)
+border_color = Color(0.81486076, 0.7948862, 0.79455584, 1)
+
+[resource]
+Button/fonts/font = ExtResource("1_t6c4b")
+Button/styles/focus = SubResource("StyleBoxFlat_bipdn")
+Button/styles/hover = SubResource("StyleBoxFlat_cni3f")
+Button/styles/normal = SubResource("StyleBoxFlat_q67kw")
+Button/styles/pressed = SubResource("StyleBoxFlat_bipdn")
+MarginContainer/constants/margin_bottom = 10
+MarginContainer/constants/margin_left = 10
+MarginContainer/constants/margin_right = 10
+MarginContainer/constants/margin_top = 10
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_41ywq")

@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://b5bjx4y5qcp1"]
+
+[ext_resource type="Script" uid="uid://c68ylucmt70dl" path="res://eren's/levels/doors/door.gd" id="1_wqo6q"]
+[ext_resource type="Texture2D" uid="uid://bjby3nmbtn86" path="res://eren's/levels/doors/Dungeon Tile Set.png" id="2_srkme"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a15pj"]
+size = Vector2(15.5, 30)
+
+[node name="door" type="Node2D"]
+script = ExtResource("1_wqo6q")
+
+[node name="exitarea2d" type="Sprite2D" parent="."]
+position = Vector2(11, -13)
+texture = ExtResource("2_srkme")
+
+[node name="Area2D" type="Area2D" parent="exitarea2d"]
+collision_layer = 64
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exitarea2d/Area2D"]
+position = Vector2(-2.25, -1)
+shape = SubResource("RectangleShape2D_a15pj")
+
+[connection signal="body_entered" from="exitarea2d/Area2D" to="." method="_on_area_2d_body_entered"]

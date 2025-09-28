@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://bru1pdqxeepir"]
+
+[ext_resource type="Script" uid="uid://c832jgq7e67oo" path="res://eren's/scripts/game_screen.gd" id="1_7qmas"]
+[ext_resource type="Texture2D" uid="uid://rhocrulbfgvo" path="res://eren's/ui/pause.png" id="2_3dt1u"]
+
+[node name="GameScreen" type="CanvasLayer"]
+script = ExtResource("1_7qmas")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="pauseTextureButton" type="TextureButton" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+texture_normal = ExtResource("2_3dt1u")
+
+[connection signal="pressed" from="MarginContainer/pauseTextureButton" to="." method="_on_pause_texture_button_pressed"]
